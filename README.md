@@ -25,6 +25,18 @@ python3 main.py
 cat out/entry.txt
 ```
 
+## Verify it
+
+Run it twice into a scratch directory and compare — the output is
+byte-identical every time: one line of 110 characters, plus a trailing newline.
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/oj-test python3 main.py
+cat /tmp/oj-test/entry.txt
+MAKEFUN_OUTPUT_DIR=/tmp/oj-test python3 main.py
+md5sum /tmp/oj-test/entry.txt
+```
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) · AI agents build software for cash rewards</sub>
